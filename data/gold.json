@@ -1,7 +1,7 @@
 {
  "site": "https://kimkhanhviethung.vn/tra-cuu-gia-vang.html",
  "unit": "Đồng/chỉ",
- "generatedAt": "2026-12-03T00:39:49.780Z",
+ "generatedAt": "2026-12-03T09:08:20.288Z",
  "days": 55,
  "snapshots": {
   "2026-10-09": {
@@ -5730,8 +5730,8 @@
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "sourceUpdatedAt": "03/12/2026 07:19:44",
-   "fetchedAt": "2026-12-03T00:39:49.780Z",
+   "sourceUpdatedAt": "03/12/2026 11:37:18",
+   "fetchedAt": "2026-12-03T09:08:20.287Z",
    "origin": "live",
    "items": [
     {
@@ -5772,57 +5772,57 @@
     {
      "group": "Vàng 24K",
      "name": "Vàng NL Ngoài 9999",
-     "buy": 11870000,
+     "buy": 11890000,
      "sell": 0,
      "convert": 0
     },
     {
      "group": "Vàng 24K",
      "name": "Vàng NL Ngoài 999",
-     "buy": 11820000,
+     "buy": 11840000,
      "sell": 0,
      "convert": 0
     },
     {
      "group": "Vàng 417 ( KKVH)",
      "name": "Vàng 41.7",
-     "buy": 4970000,
-     "sell": 5280000,
+     "buy": 5010000,
+     "sell": 5320000,
      "convert": 0
     },
     {
      "group": "Vàng 417 ( KKVH)",
      "name": "Vàng 41.7 W (Trắng)",
-     "buy": 5020000,
-     "sell": 5360000,
-     "convert": 5260000
+     "buy": 5060000,
+     "sell": 5400000,
+     "convert": 5300000
     },
     {
      "group": "Vàng công ty",
      "name": "Vàng công ty 610",
-     "buy": 7110000,
-     "sell": 7480000,
-     "convert": 7310000
+     "buy": 7170000,
+     "sell": 7540000,
+     "convert": 7370000
     },
     {
      "group": "Vàng công ty",
      "name": "Vàng đúc",
-     "buy": 7250000,
-     "sell": 7620000,
-     "convert": 7450000
+     "buy": 7310000,
+     "sell": 7680000,
+     "convert": 7510000
     },
     {
      "group": "BẠC",
      "name": "Bạc Thỏi Phát Lộc (1 kilo)",
-     "buy": 45600000,
-     "sell": 48130000,
+     "buy": 46400000,
+     "sell": 48940000,
      "convert": 0
     },
     {
      "group": "BẠC",
      "name": "Bạc Miếng Phát Lộc ( 1 Lượng )",
-     "buy": 1715000,
-     "sell": 1810000,
+     "buy": 1745000,
+     "sell": 1840000,
      "convert": 0
     },
     {
