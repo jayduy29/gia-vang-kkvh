@@ -1,7 +1,7 @@
 {
  "site": "https://kimkhanhviethung.vn/tra-cuu-gia-vang.html",
  "unit": "Đồng/chỉ",
- "generatedAt": "2026-12-12T00:35:51.599Z",
+ "generatedAt": "2026-12-12T16:59:02.238Z",
  "days": 64,
  "snapshots": {
   "2026-10-09": {
@@ -6684,56 +6684,56 @@
   },
   "2026-12-12": {
    "date": "2026-12-12",
-   "sourceUpdatedAt": "12/12/2026 07:18:22",
-   "fetchedAt": "2026-12-12T00:35:51.598Z",
+   "sourceUpdatedAt": "12/12/2026 16:14:20",
+   "fetchedAt": "2026-12-12T16:59:02.238Z",
    "origin": "live",
    "items": [
     {
      "group": "Vàng 24K",
      "name": "Vàng 999.9",
-     "buy": 12160000,
-     "sell": 12340000,
+     "buy": 12170000,
+     "sell": 12350000,
      "convert": 0
     },
     {
      "group": "Vàng 24K",
      "name": "Vàng Nhẫn Khâu 98",
-     "buy": 11820000,
-     "sell": 11980000,
+     "buy": 11830000,
+     "sell": 11990000,
      "convert": 0
     },
     {
      "group": "Vàng 24K",
      "name": "Vàng Nhẫn Khâu 97 ( Quảng Nam )",
-     "buy": 11650000,
-     "sell": 11810000,
+     "buy": 11660000,
+     "sell": 11820000,
      "convert": 0
     },
     {
      "group": "Vàng 24K",
      "name": "Vàng Nhẫn Khâu 96",
-     "buy": 11470000,
-     "sell": 11630000,
+     "buy": 11480000,
+     "sell": 11640000,
      "convert": 0
     },
     {
      "group": "Vàng 24K",
      "name": "Nữ trang 980",
-     "buy": 11830000,
-     "sell": 12160000,
+     "buy": 11840000,
+     "sell": 12170000,
      "convert": 0
     },
     {
      "group": "Vàng 24K",
      "name": "Vàng NL Ngoài 9999",
-     "buy": 12060000,
+     "buy": 12070000,
      "sell": 0,
      "convert": 0
     },
     {
      "group": "Vàng 24K",
      "name": "Vàng NL Ngoài 999",
-     "buy": 12010000,
+     "buy": 12020000,
      "sell": 0,
      "convert": 0
     },
