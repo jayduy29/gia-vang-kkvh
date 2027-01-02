@@ -1,8 +1,8 @@
 {
  "site": "https://kimkhanhviethung.vn/tra-cuu-gia-vang.html",
  "unit": "Đồng/chỉ",
- "generatedAt": "2027-01-01T09:54:10.781Z",
- "days": 84,
+ "generatedAt": "2027-01-02T09:17:48.893Z",
+ "days": 85,
  "snapshots": {
   "2026-10-09": {
    "date": "2026-10-09",
@@ -8806,6 +8806,112 @@
    "date": "2027-01-01",
    "sourceUpdatedAt": "01/01/2027 07:23:22",
    "fetchedAt": "2027-01-01T09:54:10.781Z",
+   "origin": "live",
+   "items": [
+    {
+     "group": "Vàng 24K",
+     "name": "Vàng 999.9",
+     "buy": 11810000,
+     "sell": 11990000,
+     "convert": 0
+    },
+    {
+     "group": "Vàng 24K",
+     "name": "Vàng Nhẫn Khâu 98",
+     "buy": 11470000,
+     "sell": 11630000,
+     "convert": 0
+    },
+    {
+     "group": "Vàng 24K",
+     "name": "Vàng Nhẫn Khâu 97 ( Quảng Nam )",
+     "buy": 11300000,
+     "sell": 11460000,
+     "convert": 0
+    },
+    {
+     "group": "Vàng 24K",
+     "name": "Vàng Nhẫn Khâu 96",
+     "buy": 11120000,
+     "sell": 11280000,
+     "convert": 0
+    },
+    {
+     "group": "Vàng 24K",
+     "name": "Nữ trang 980",
+     "buy": 11480000,
+     "sell": 11810000,
+     "convert": 0
+    },
+    {
+     "group": "Vàng 24K",
+     "name": "Vàng NL Ngoài 9999",
+     "buy": 11710000,
+     "sell": 0,
+     "convert": 0
+    },
+    {
+     "group": "Vàng 24K",
+     "name": "Vàng NL Ngoài 999",
+     "buy": 11660000,
+     "sell": 0,
+     "convert": 0
+    },
+    {
+     "group": "Vàng 417 ( KKVH)",
+     "name": "Vàng 41.7",
+     "buy": 4860000,
+     "sell": 5170000,
+     "convert": 0
+    },
+    {
+     "group": "Vàng 417 ( KKVH)",
+     "name": "Vàng 41.7 W (Trắng)",
+     "buy": 4910000,
+     "sell": 5250000,
+     "convert": 5150000
+    },
+    {
+     "group": "Vàng công ty",
+     "name": "Vàng công ty 610",
+     "buy": 7010000,
+     "sell": 7380000,
+     "convert": 7210000
+    },
+    {
+     "group": "Vàng công ty",
+     "name": "Vàng đúc",
+     "buy": 7150000,
+     "sell": 7520000,
+     "convert": 7350000
+    },
+    {
+     "group": "BẠC",
+     "name": "Bạc Thỏi Phát Lộc (1 kilo)",
+     "buy": 44270000,
+     "sell": 46800000,
+     "convert": 0
+    },
+    {
+     "group": "BẠC",
+     "name": "Bạc Miếng Phát Lộc ( 1 Lượng )",
+     "buy": 1665000,
+     "sell": 1760000,
+     "convert": 0
+    },
+    {
+     "group": "BẠC",
+     "name": "Bạc Trang sức",
+     "buy": 95000,
+     "sell": 190000,
+     "convert": 0
+    }
+   ]
+  },
+  "2027-01-02": {
+   "date": "2027-01-02",
+   "sourceUpdatedAt": "02/01/2027 07:16:42",
+   "fetchedAt": "2027-01-02T09:17:48.892Z",
    "origin": "live",
    "items": [
     {
